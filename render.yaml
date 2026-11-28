@@ -1,0 +1,14 @@
+# Servidor puente (puente/servidor) en Render, plan gratis.
+# Render -> New -> Blueprint -> este repo. PUENTE_TOKEN se genera solo: cópialo de Environment.
+services:
+  - type: web
+    name: carrito-puente
+    runtime: node
+    plan: free
+    region: ohio
+    buildCommand: npm install
+    startCommand: node servidor.mjs
+    healthCheckPath: /salud
+    envVars:
+      - key: PUENTE_TOKEN
+        generateValue: true

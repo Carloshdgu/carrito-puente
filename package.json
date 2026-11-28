@@ -1,0 +1,10 @@
+{
+  "name": "carrito-puente-servidor",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "main": "servidor.mjs",
+  "engines": { "node": ">=20" },
+  "scripts": { "start": "node servidor.mjs" },
+  "dependencies": { "ws": "^8.18.0" }
+}
